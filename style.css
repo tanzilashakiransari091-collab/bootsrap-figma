@@ -1,0 +1,117 @@
+/* GENERAL RESET */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+}
+
+/* HERO IMAGE */
+.hero-img {
+    max-width: 100%;
+}
+
+/* CLIENT LOGOS */
+.client-logo {
+    width: 90px;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+.client-logo:hover {
+    opacity: 1;
+}
+
+/* STATS ICON */
+.stats-icon {
+    width: 40px;
+    height: 40px;
+    background: #E4F6ED;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* FOOTER */
+.footer p,
+.footer h6 {
+    margin: 4px 0;
+}
+
+/* RESPONSIVE MEDIA QUERIES */
+
+/* 📱 MOBILE (max-width: 576px) */
+@media (max-width: 576px) {
+
+    /* HERO Section */
+    .hero {
+        text-align: center;
+        padding-top: 30px;
+    }
+
+    /* Clients logos compact */
+    .client-logo {
+        width: 70px;
+    }
+
+    /* 3 Cards full width */
+    .card {
+        margin-bottom: 15px;
+    }
+
+    /* Statistics section */
+    .stats-grid {
+        margin-top: 25px !important;
+    }
+
+    .stats-grid .col-6 {
+        text-align: center;
+        flex-direction: column !important;
+        gap: 5px !important;
+    }
+
+    .stats-grid img {
+        margin-bottom: 5px;
+    }
+
+    /* Footer stack */
+    .footer .row {
+        text-align: center;
+    }
+
+    .footer input {
+        margin-top: 10px;
+    }
+}
+
+/* 📱📲 SMALL TABLETS (max-width: 768px) */
+@media (max-width: 768px) {
+
+    .hero {
+        text-align: center;
+    }
+
+    .stats-grid {
+        margin-top: 20px;
+    }
+
+    .stats-grid .col-6 {
+        gap: 10px;
+    }
+
+    .footer .row {
+        margin-top: 20px;
+    }
+}
+
+/* 💻 TABLETS + SMALL LAPTOPS (max-width: 992px) */
+@media (max-width: 992px) {
+
+    .hero {
+        padding: 40px 0;
+    }
+
+    .stats-grid .col-6 {
+        gap: 12px;
+    }
+}
+
